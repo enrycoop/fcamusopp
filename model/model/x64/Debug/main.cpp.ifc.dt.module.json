@@ -1,0 +1,18 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "model\\x64\\Debug\\main.obj",
+            "outputs": [
+                "model\\x64\\Debug\\main.cpp.ifc.dt.module.json",
+                "model\\x64\\Debug\\main.cpp.ifc.dt.d.json"
+            ],
+            "requires": [
+                {
+                    "logical-name": "std"
+                }
+            ]
+        }
+    ]
+}

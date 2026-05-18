@@ -1,0 +1,18 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "model\\x64\\Debug\\main.obj",
+            "outputs": [
+                "C:\\Users\\enric\\sources\\fcamusopp\\model\\model\\x64\\Debug\\vc145.pdb",
+                "model\\x64\\Debug\\"
+            ],
+            "requires": [
+                {
+                    "logical-name": "std"
+                }
+            ]
+        }
+    ]
+}

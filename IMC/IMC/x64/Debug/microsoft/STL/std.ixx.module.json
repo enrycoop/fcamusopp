@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "IMC\\x64\\Debug\\microsoft/STL\\std.ixx.obj",
+            "outputs": [
+                "C:\\Users\\enric\\sources\\fcamusopp\\IMC\\IMC\\x64\\Debug\\vc145.pdb",
+                "IMC\\x64\\Debug\\microsoft/STL\\",
+                "C:\\Users\\enric\\sources\\fcamusopp\\IMC\\IMC\\x64\\Debug\\microsoft\\STL\\std.ixx.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "std",
+                    "source-path": "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\modules\\std.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

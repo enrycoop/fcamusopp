@@ -1,0 +1,26 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "IMC\\x64\\Debug\\main.obj",
+            "outputs": [
+                "IMC\\x64\\Debug\\main.h_CE2A5F3448CD7E3F.ifc.dt.module.json",
+                "IMC\\x64\\Debug\\main.h_CE2A5F3448CD7E3F.ifc.dt.d.json",
+                "IMC\\x64\\Debug\\main.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\enric\\sources\\fcamusopp\\IMC\\main.h",
+                    "source-path": "c:\\users\\enric\\sources\\fcamusopp\\imc\\main.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "std"
+                }
+            ]
+        }
+    ]
+}
