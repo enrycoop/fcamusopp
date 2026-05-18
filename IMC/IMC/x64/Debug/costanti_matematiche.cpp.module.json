@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "IMC\\x64\\Debug\\costanti_matematiche.obj",
+            "outputs": [
+                "C:\\Users\\enric\\sources\\fcamusopp\\IMC\\IMC\\x64\\Debug\\vc145.pdb",
+                "IMC\\x64\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}

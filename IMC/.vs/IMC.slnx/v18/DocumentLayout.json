@@ -9,6 +9,14 @@
     {
       "AbsoluteMoniker": "D:0:0:{0EADD832-EEFD-4390-AB53-43DEE7C1A383}|IMC.vcxproj|C:\\Users\\enric\\sources\\fcamusopp\\IMC\\main.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{0EADD832-EEFD-4390-AB53-43DEE7C1A383}|IMC.vcxproj|solutionrelative:main.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EADD832-EEFD-4390-AB53-43DEE7C1A383}|IMC.vcxproj|C:\\Users\\enric\\sources\\fcamusopp\\IMC\\area_cerchio.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0EADD832-EEFD-4390-AB53-43DEE7C1A383}|IMC.vcxproj|solutionrelative:area_cerchio.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EADD832-EEFD-4390-AB53-43DEE7C1A383}|IMC.vcxproj|C:\\Users\\enric\\sources\\fcamusopp\\IMC\\costanti_matematiche.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0EADD832-EEFD-4390-AB53-43DEE7C1A383}|IMC.vcxproj|solutionrelative:costanti_matematiche.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -28,7 +36,7 @@
               "RelativeDocumentMoniker": "main.cpp",
               "ToolTip": "C:\\Users\\enric\\sources\\fcamusopp\\IMC\\main.cpp",
               "RelativeToolTip": "main.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-05-18T14:18:07.709Z",
               "IsPinned": true,
@@ -42,10 +50,36 @@
               "RelativeDocumentMoniker": "main.h",
               "ToolTip": "C:\\Users\\enric\\sources\\fcamusopp\\IMC\\main.h",
               "RelativeToolTip": "main.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-05-18T14:28:38.713Z",
               "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "area_cerchio.cpp",
+              "DocumentMoniker": "C:\\Users\\enric\\sources\\fcamusopp\\IMC\\area_cerchio.cpp",
+              "RelativeDocumentMoniker": "area_cerchio.cpp",
+              "ToolTip": "C:\\Users\\enric\\sources\\fcamusopp\\IMC\\area_cerchio.cpp",
+              "RelativeToolTip": "area_cerchio.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-18T19:26:52.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "costanti_matematiche.cpp",
+              "DocumentMoniker": "C:\\Users\\enric\\sources\\fcamusopp\\IMC\\costanti_matematiche.cpp",
+              "RelativeDocumentMoniker": "costanti_matematiche.cpp",
+              "ToolTip": "C:\\Users\\enric\\sources\\fcamusopp\\IMC\\costanti_matematiche.cpp",
+              "RelativeToolTip": "costanti_matematiche.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-18T19:03:14.012Z",
               "EditorCaption": ""
             }
           ]

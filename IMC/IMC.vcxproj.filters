@@ -18,6 +18,12 @@
     <ClCompile Include="main.cpp">
       <Filter>File di origine</Filter>
     </ClCompile>
+    <ClCompile Include="costanti_matematiche.cpp">
+      <Filter>File di origine</Filter>
+    </ClCompile>
+    <ClCompile Include="area_cerchio.cpp">
+      <Filter>File di origine</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="main.h">
